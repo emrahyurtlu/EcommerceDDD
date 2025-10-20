@@ -8,7 +8,6 @@ public sealed class CartItemConfig : IEntityTypeConfiguration<CartItem>
 {
     public void Configure(EntityTypeBuilder<CartItem> b)
     {
-        b.ToTable("CartItems");
         b.HasKey(x => x.Id);
 
         b.Property<Guid>("CartId").IsRequired();

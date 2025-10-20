@@ -9,7 +9,6 @@ public sealed class ProductConfig : IEntityTypeConfiguration<Product>
 {
     public void Configure(EntityTypeBuilder<Product> b)
     {
-        b.ToTable("Products");
         b.HasKey(x => x.Id);
 
         b.Property(x => x.CategoryId).IsRequired();

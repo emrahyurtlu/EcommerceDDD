@@ -1,5 +1,4 @@
-﻿// File: ECommerce.Domain/Orders/Order.cs
-using Ecommerce.Domain.Abstractions;
+﻿using Ecommerce.Domain.Abstractions;
 using ECommerce.Domain.ValueObjects;
 
 namespace ECommerce.Domain.Orders;

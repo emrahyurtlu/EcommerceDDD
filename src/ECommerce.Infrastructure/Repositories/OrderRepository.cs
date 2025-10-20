@@ -14,6 +14,13 @@ public sealed class OrderRepository : IOrderRepository
               .Include("_lines")
               .FirstOrDefaultAsync(x => x.Id == id, ct);
 
+    public Task<Order?> GetByIdAsync(Guid id, CancellationToken ct) =>
+        _db.Set<Order>()
+           .AsNoTracking()
+           .Include(o => o.Lines)
+           .FirstOrDefaultAsync(o => o.Id == id, ct);
+
+
     public Task AddAsync(Order order, CancellationToken ct)
         => _db.Set<Order>().AddAsync(order, ct).AsTask();
 

@@ -8,7 +8,6 @@ public sealed class OrderConfig : IEntityTypeConfiguration<Order>
 {
     public void Configure(EntityTypeBuilder<Order> b)
     {
-        b.ToTable("Orders");
         b.HasKey(x => x.Id);
 
         b.Property(x => x.CustomerId).IsRequired();

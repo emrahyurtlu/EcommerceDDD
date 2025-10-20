@@ -1,5 +1,4 @@
-﻿// File: ECommerce.Domain/Orders/Order.cs
-using ECommerce.Domain.Abstractions;
+﻿using ECommerce.Domain.Abstractions;
 using ECommerce.Domain.ValueObjects;
 using static ECommerce.Domain.DomainEvents.DomainEvents;
 

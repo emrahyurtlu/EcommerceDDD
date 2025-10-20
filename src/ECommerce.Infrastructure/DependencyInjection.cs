@@ -1,4 +1,6 @@
 ﻿using ECommerce.Application.Abstractions;
+using ECommerce.Application.Messaging;
+using ECommerce.Infrastructure.Outbox;
 using ECommerce.Infrastructure.Repositories;
 using ECommerce.Infrastructure.Seed;
 using Microsoft.EntityFrameworkCore;
@@ -43,6 +45,9 @@ public static class DependencyInjection
                 throw;
             }
         }
+
+        services.AddScoped<IIntegrationEventPublisher, LoggingIntegrationEventPublisher>();
+        services.AddHostedService<OutboxDispatcher>();
 
         return services;
     }

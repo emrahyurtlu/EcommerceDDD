@@ -8,7 +8,6 @@ public sealed class CartConfig : IEntityTypeConfiguration<Cart>
 {
     public void Configure(EntityTypeBuilder<Cart> b)
     {
-        b.ToTable("Carts");
         b.HasKey(x => x.Id);
 
         b.Property(x => x.CustomerId).IsRequired();
@@ -23,4 +22,5 @@ public sealed class CartConfig : IEntityTypeConfiguration<Cart>
          .UsePropertyAccessMode(PropertyAccessMode.Field);
     }
 }
+
 

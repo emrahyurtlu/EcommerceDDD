@@ -1,5 +1,4 @@
-﻿// File: ECommerce.Domain/DomainEvents/DomainEvents.cs
-using MediatR;
+﻿using MediatR;
 
 namespace ECommerce.Domain.DomainEvents;
 

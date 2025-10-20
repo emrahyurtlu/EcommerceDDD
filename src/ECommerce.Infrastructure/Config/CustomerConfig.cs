@@ -8,7 +8,6 @@ public sealed class CustomerConfig : IEntityTypeConfiguration<Customer>
 {
     public void Configure(EntityTypeBuilder<Customer> b)
     {
-        b.ToTable("Customers");
         b.HasKey(x => x.Id);
         b.Property(x => x.IsActive).IsRequired();
         b.Property(x => x.CreatedAt).IsRequired();

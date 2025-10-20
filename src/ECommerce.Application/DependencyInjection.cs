@@ -18,6 +18,9 @@ public static class DependencyInjection
         services.AddScoped<Carts.ICartService, Carts.CartService>();
         services.AddScoped<Orders.IOrderService, Orders.OrderService>();
 
+        // Registers the notifications
+        services.AddMediatR(cfg => cfg.RegisterServicesFromAssemblies(Assembly.GetExecutingAssembly()));
+
         return services;
     }
 }
